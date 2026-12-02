@@ -1,0 +1,32 @@
+p
+{
+    background-color: rgb(149, 190, 208);
+    font-size: 40px;
+
+}
+
+/* Universal Selector Example */
+*{
+    background-color: rgb(159, 136, 21);
+}
+
+/* Tag Selector Example */
+/* h2
+{
+  background-color: rgb(4, 3, 4);
+  font-size: 30px;
+} */
+
+#Heading3
+{
+font-size: 35px;
+color: darkcyan;
+}
+
+.Paragraph
+{
+    font-size: 40px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
