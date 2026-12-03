@@ -1,32 +1,75 @@
-p
+/* .display1
 {
-    background-color: rgb(149, 190, 208);
-    font-size: 40px;
-
+    height: 150px;
+    width: 200px;
+   background-color: aquamarine;
+   border: 3px solid black;
+   display: block;
 }
 
-/* Universal Selector Example */
-*{
-    background-color: rgb(159, 136, 21);
+.display2
+{
+    height: 200px;
+    width: 300px;
+   background-color: rgb(31, 111, 216);
+   border: 3px solid rgb(162, 58, 136);
+   display: inline-block;
 }
 
-/* Tag Selector Example */
-/* h2
+.display3
 {
-  background-color: rgb(4, 3, 4);
-  font-size: 30px;
+    height: 180px;
+    width: 250px;
+   background-color: rgb(222, 232, 82);
+   border: 3px solid black;
+   display: inline;
+}
+
+.display4
+{
+    height: 190px;
+    width: 270px;
+   background-color: rgb(96, 37, 37);
+   border: 3px solid rgb(31, 95, 123);
+   display: none;
 } */
 
-#Heading3
+.b1
 {
-font-size: 35px;
-color: darkcyan;
+    height: 200px;
+    width: 250px;
+    background-color: aqua;
+    border: 6px solid rgb(205, 79, 100);
 }
 
-.Paragraph
+.b2
 {
-    font-size: 40px;
-    font-weight: bold;
-    text-decoration: underline;
+    height: 200px;
+    width: 250px;
+    background-color: rgb(19, 220, 220);
+    border: 6px solid rgb(206, 22, 53);
 }
 
+.b3
+{
+    height: 200px;
+    width: 250px;
+    background-color: rgb(39, 186, 102);
+    border: 6px solid rgb(205, 79, 100);
+}
+
+.b4
+{
+    height: 200px;
+    width: 250px;
+    background-color: aqua;
+    border: 6px solid rgb(37, 35, 36);
+}
+.parent
+{
+    height: 400px;
+    border: 5px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
